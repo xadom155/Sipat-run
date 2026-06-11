@@ -25,7 +25,7 @@ let obstacles = [];
 let score = 0;
 let scoreText;
 let gameOver = false;
-let gameSpeed = 5; // velocidade inicial do jogo
+let gameSpeed = 7; // velocidade inicial do jogo
 let jumpLocked = false;
 let collectibles;
 let epiCount = 0;
@@ -278,8 +278,8 @@ function update() {
     score += 0.05;
     scoreText.setText('DISTÂNCIA: ' + Math.floor(score) + 'm');
 
-    bg1.x -= 4.5; // velocidade de movimento do fundo
-    bg2.x -= 4.5; // velocidade de movimento do fundo
+    bg1.x -= 6.0; // velocidade de movimento do fundo
+    bg2.x -= 6.0; // velocidade de movimento do fundo
 
         if (bg1.x <= -180) {
         bg1.x = bg2.x + 360;
@@ -289,7 +289,7 @@ function update() {
         bg2.x = bg1.x + 360;
 }
 
-    gameSpeed += 0.0005; // aceleração gradual do jogo
+    gameSpeed += 0.0010; // aceleração gradual do jogo
 
     obstacles.forEach((obstacle, index) => {
         obstacle.x -= gameSpeed;
@@ -373,7 +373,7 @@ function jump(scene) {
 
         jumpSound.play();
 
-        player.setVelocityY(-900);
+        player.setVelocityY(-700);
 
         jumpLocked = true;
 
