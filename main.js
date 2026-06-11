@@ -373,7 +373,7 @@ function jump(scene) {
 
         jumpSound.play();
 
-        player.setVelocityY(-750);
+        player.setVelocityY(-900);
 
         jumpLocked = true;
 
