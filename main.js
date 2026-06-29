@@ -4,6 +4,13 @@ const config = {
     height: 640,
     parent: 'game',
     backgroundColor: '#1d3557',
+    scale: {
+        parent: 'game',
+        width: 360,
+        height: 640,
+        mode: Phaser.Scale.FIT,
+        autoCenter: Phaser.Scale.CENTER_BOTH
+    },
     physics: {
         default: 'arcade',
         arcade: {

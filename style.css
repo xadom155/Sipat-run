@@ -1,16 +1,49 @@
+html,
 body {
+    width: 100%;
+    height: 100%;
     margin: 0;
     padding: 0;
     background: #111;
+}
+
+body {
+    min-height: 100vh;
+    min-height: 100dvh;
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
     overflow: hidden;
     font-family: Arial, sans-serif;
+    touch-action: manipulation;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+#game {
+    width: 100vw;
+    height: 100vh;
+    height: 100dvh;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background: #111;
 }
 
 canvas {
-    border: 3px solid #00ff88;
+    display: block;
+    max-width: 100vw;
+    max-height: 100vh;
+    max-height: 100dvh;
+    border: 0;
     border-radius: 10px;
+    box-shadow: 0 0 0 3px #00ff88;
+}
+
+.sipat-cadastro-overlay input,
+.sipat-cadastro-overlay select {
+    -webkit-user-select: text;
+    user-select: text;
 }
