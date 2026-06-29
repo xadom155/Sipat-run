@@ -4,6 +4,7 @@ const config = {
     height: 640,
     parent: 'game',
     backgroundColor: '#1d3557',
+    resolution: Math.min(window.devicePixelRatio || 1, 3),
     scale: {
         parent: 'game',
         width: 360,
